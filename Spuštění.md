@@ -5,7 +5,7 @@
 
 # Postup mino IDE
 
-1. V kořenovém adresáři spustit build.bat. Tento script vytvoří JAR a ihned spustí službu na portu 8081.
+1. V kořenovém adresáři spustit build.bat. Tento skript vytvoří JAR a ihned spustí službu na portu 8081.
 
 # Postup v IDE
 
